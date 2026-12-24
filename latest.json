@@ -1,8 +1,8 @@
 {
     "Schema":  1,
     "App":  "BA",
-    "Version":  "1.5.0",
-    "DownloadUrl":  "https://github.com/curtner04/bastion-aide-downloads/releases/download/bastion-aide-1.5.0-38722dbc9366210f/BA-Setup.exe",
-    "SHA256":  "38722dbc9366210f0c6cfc72d430205abe8eafdc416f1fb8179c127d6b9ef1f0",
-    "Bytes":  4489062
+    "Version":  "1.5.1",
+    "DownloadUrl":  "https://github.com/curtner04/bastion-aide-downloads/releases/download/bastion-aide-1.5.1-67d02def41bbeb5f/BA-Setup.exe",
+    "SHA256":  "67d02def41bbeb5f93d7eb8acbf3f5dac85f03fd1396ea49860918a127c503ee",
+    "Bytes":  4489216
 }
